@@ -10,11 +10,11 @@
     * [5th Company (Long Range)](https://github.com/St-Elraphel-I/White-Templars/wiki/5th-Company-(Long-Range))
   * Reserve Companies
     * [6th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/6th-Company)
-    * [7th Company]()
-    * [8th Company]()
-    * [9th Company]()
+    * [7th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/7th-Company)
+    * [8th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/8th-Company)
+    * [9th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/9th-Company)
   * Scout Companies
-    * [10th Company]()
+    * [10th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/10th-Company)
   * [Armoury]()
   * [Librarius]()
   * [Reclusiam]()

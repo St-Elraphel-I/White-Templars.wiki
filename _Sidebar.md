@@ -1,7 +1,7 @@
 * [White Templars](https://github.com/St-Elraphel-I/White-Templars/wiki)
 * [Chapter Organization](https://github.com/St-Elraphel-I/White-Templars/wiki/Chapter-Organization)
   * [Chapter Command](https://github.com/St-Elraphel-I/White-Templars/wiki/Chapter-Command)
-  * [1st Company]()
+  * [1st Company (Veterans)](https://github.com/St-Elraphel-I/White-Templars/wiki/1st-Company-(Veterans))
   * [2nd Company]()
   * [3rd Company]()
   * [4th Company]()

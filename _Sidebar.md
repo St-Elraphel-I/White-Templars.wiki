@@ -9,7 +9,7 @@
     * [4th Company (Mid Range)](https://github.com/St-Elraphel-I/White-Templars/wiki/4th-Company-(Mid-Range))
     * [5th Company (Long Range)](https://github.com/St-Elraphel-I/White-Templars/wiki/5th-Company-(Long-Range))
   * Reserve Companies
-    * [6th Company]()
+    * [6th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/6th-Company)
     * [7th Company]()
     * [8th Company]()
     * [9th Company]()

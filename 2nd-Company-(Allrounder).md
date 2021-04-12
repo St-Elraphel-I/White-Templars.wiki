@@ -1,4 +1,4 @@
-## 2nd Company (Battle Company - Allrounder) (Warhammer 40,000 9th Edition) [291 PL, -1CP, 5,736pts] ##
+## 2nd Company (Allrounder) (Warhammer 40,000 9th Edition) [291 PL, -1CP, 5,736pts] ##
 
 #### HQ [17 PL, 325pts] ####
 * **Lieutenants [8 PL, 150pts]**

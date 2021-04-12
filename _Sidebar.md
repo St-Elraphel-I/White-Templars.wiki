@@ -6,7 +6,7 @@
   * Battle Companies
     * [2nd Company (Allrounder)](https://github.com/St-Elraphel-I/White-Templars/wiki/2nd-Company-(Battle-Company---Allrounder))
     * [3rd Company (Close Combat)](https://github.com/St-Elraphel-I/White-Templars/wiki/3rd-Company-(Close-Combat))
-    * [4th Company]()
+    * [4th Company (Mid Range)](https://github.com/St-Elraphel-I/White-Templars/wiki/4th-Company-(Mid-Range))
     * [5th Company]()
     * [6th Company]()
   * [7th Company]()

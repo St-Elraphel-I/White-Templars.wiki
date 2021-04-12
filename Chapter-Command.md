@@ -1,10 +1,7 @@
 ## Chapter Command (Warhammer 40,000 9th Edition) [48 PL, 960pts] ##
 
-### Unbound Army (Faction) (Imperium - Adeptus Astartes - Ultramarines) [48 PL, 960pts] ###
-
-**Rules:** *Angels of Death, Bolter Discipline, Shock Assault*
-
 #### HQ [19 PL, 365pts] ####
+
 * **Ordensmeister - Primaris Captain [5 PL, 105pts]**
 
     Frag & Krak grenades

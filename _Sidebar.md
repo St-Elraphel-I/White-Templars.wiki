@@ -15,7 +15,7 @@
     * [9th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/9th-Company)
   * Scout Companies
     * [10th Company](https://github.com/St-Elraphel-I/White-Templars/wiki/10th-Company)
-  * [Armoury]()
-  * [Librarius]()
-  * [Reclusiam]()
-  * [Apothecarion]()
+  * [Armoury](https://github.com/St-Elraphel-I/White-Templars/wiki/Armoury)
+  * [Librarius](https://github.com/St-Elraphel-I/White-Templars/wiki/Librarius)
+  * [Reclusiam](https://github.com/St-Elraphel-I/White-Templars/wiki/Reclusiam)
+  * [Apothecarion](https://github.com/St-Elraphel-I/White-Templars/wiki/Apothecarion)

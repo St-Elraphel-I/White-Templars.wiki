@@ -5,7 +5,7 @@
     * [1st Company](https://github.com/St-Elraphel-I/White-Templars/wiki/1st-Company-(Veterans))
   * Battle Companies
     * [2nd Company (Allrounder)](https://github.com/St-Elraphel-I/White-Templars/wiki/2nd-Company-(Battle-Company---Allrounder))
-    * [3rd Company]()
+    * [3rd Company (Close Combat)](https://github.com/St-Elraphel-I/White-Templars/wiki/3rd-Company-(Close-Combat))
     * [4th Company]()
     * [5th Company]()
     * [6th Company]()

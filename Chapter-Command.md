@@ -1,21 +1,21 @@
 # Chapter Command (Warhammer 40,000 9th Edition) [960pts]
 
-- [Chapter Command (Warhammer 40,000 9th Edition) [960pts]](#chapter-command--warhammer-40-000-9th-edition---960pts-)
+- [Chapter Command (Warhammer 40,000 9th Edition) [960pts]](#chapter-command-warhammer-40-000-9th-edition-960pts)
   - [Chapter Master](#chapter-master)
-    - [Primaris Captain [105pts]](#primaris-captain--105pts-)
+    - [Primaris Captain [105pts]](#primaris-captain-105pts)
   - [Chapter Equerries](#chapter-equerries)
-    - [Primaris Chaplain [85pts]](#primaris-chaplain--85pts-)
-    - [Primaris Librarian [95pts]](#primaris-librarian--95pts-)
-    - [Primaris Techmarine [80pts]](#primaris-techmarine--80pts-)
-    - [Primaris Apothecary [80pts]](#primaris-apothecary--80pts-)
-    - [Bladeguard Ancient [85pts]](#bladeguard-ancient--85pts-)
-    - [Company Champion [55pts]](#company-champion--55pts-)
+    - [Primaris Chaplain [85pts]](#primaris-chaplain-85pts)
+    - [Primaris Librarian [95pts]](#primaris-librarian-95pts)
+    - [Primaris Techmarine [80pts]](#primaris-techmarine-80pts)
+    - [Primaris Apothecary [80pts]](#primaris-apothecary-80pts)
+    - [Bladeguard Ancient [85pts]](#bladeguard-ancient-85pts)
+    - [Company Champion [55pts]](#company-champion-55pts)
   - [Honour Guard](#honour-guard)
-    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad--105pts-)
-    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad--105pts--1)
-    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad--105pts--2)
+    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad-105pts)
+    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad-105pts-1)
+    - [Bladeguard Veteran Squad [105pts]](#bladeguard-veteran-squad-105pts-2)
   - [Serfs](#serfs)
-    - [Servitors [50pts]](#servitors--50pts-)
+    - [Servitors [50pts]](#servitors-50pts)
 
 ## Chapter Master
 
